@@ -12,5 +12,3 @@ Bem-vindo ao meu repositório! Aqui é onde transformo teoria da faculdade em c�
 - **Protótipo de Tetris (Python):** mecânica de peças, rotação e organização a partir de *wireframe*.
 - **Aplicações em Java:** manipulação de matrizes e sistema de votação no console.
 - **Interface web de ocorrências (HTML/CSS):** foco em clareza de fluxo e *feedback* visual.
-
-📫 Como falar comigo: `pedrocdn2017@gmail.com` ou `https://github.com/vischnia`
